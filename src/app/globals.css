@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --bg-cream: #faf8f4;
+  --bg-sand: #f2eee6;
+  --ink-dark: #171a1c;
+  --ink-muted: #525860;
+  --pine-primary: #173a2c;
+  --pine-hover: #21523f;
+  --amber-accent: #c86d2d;
+  --border-warm: #e4ddd0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-dark);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.reveal-up {
+  will-change: transform, opacity;
+}
