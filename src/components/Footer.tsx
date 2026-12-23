@@ -78,7 +78,7 @@ export default function Footer() {
               </li>
             </ul>
             <p className="mt-4 text-[11px] leading-relaxed text-[#93aba1]">
-              Operated by {LEGAL_OWNER.name} · {LEGAL_OWNER.location} ·{" "}
+              Editorial &amp; Legal:{" "}
               <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-white">
                 {LEGAL_OWNER.email}
               </a>
@@ -86,11 +86,18 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-[#93aba1] sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-[#b2c4bc] sm:flex-row sm:items-center">
           <p>
-            &copy; {new Date().getFullYear()} {SITE_DOMAIN}. All rights reserved.
+            &copy; {new Date().getFullYear()} {SITE_DOMAIN} · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#c86d2d] underline-offset-4 transition hover:text-[#f5c79e]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
-          <p>100% English · Built for single-cat &amp; multi-cat households</p>
+          <p className="text-[#93aba1]">100% English · Built for single-cat &amp; multi-cat households</p>
         </div>
       </div>
     </footer>
